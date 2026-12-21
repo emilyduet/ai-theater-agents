@@ -14,6 +14,7 @@ rows = "\n".join(
 
 📺 頻道 EmilyDuet：{S['channel']} ｜ 🔔 訂閱：{S['channel']}?sub_confirmation=1
 ▶️ AI 劇場播放清單：{S['playlist']}
+📱 1 分鐘總覽 Short：https://youtu.be/GgfpSuPzf3c
 
 ## 員工名冊（目前 {n} 位，持續增加，依劇場集數排序）
 | 集數 | 數位員工 Skill | 做什麼 | 分類 | 它的故事 | 介紹 Short | 狀態 |

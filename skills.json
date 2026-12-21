@@ -2,13 +2,13 @@
  "channel": "https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ",
  "playlist": "https://www.youtube.com/playlist?list=PLHfrjDVEc8Ts",
  "skills": [
-  {"ep": "F02", "film": "媽媽的備註欄", "role": "洗衣店數位員工", "tags": ["門市", "客服"], "repo": "ai-theater-f02-laundry-notes", "film_url": "https://youtu.be/d6eyYjjGSIw", "short_url": "", "status": "demo",
+  {"ep": "F02", "film": "媽媽的備註欄", "role": "洗衣店數位員工", "tags": ["門市", "客服"], "repo": "ai-theater-f02-laundry-notes", "film_url": "https://youtu.be/d6eyYjjGSIw", "short_url": "https://youtu.be/ozuIvUDO38o", "status": "demo",
    "does": "洗法、取件、修補問答，收據備註變待辦；賠償客訴交給老闆"},
-  {"ep": "F07", "film": "等您先掛", "role": "颱風夜熱線分流員", "tags": ["客服", "公共服務"], "repo": "ai-theater-f07-storm-hotline", "film_url": "https://youtu.be/Itrx7uIqstI", "short_url": "", "status": "demo",
+  {"ep": "F07", "film": "等您先掛", "role": "颱風夜熱線分流員", "tags": ["客服", "公共服務"], "repo": "ai-theater-f07-storm-hotline", "film_url": "https://youtu.be/Itrx7uIqstI", "short_url": "https://youtu.be/HtOlFYqkNl0", "status": "demo",
    "does": "來電分類、查派案流程；沒有聲音、判斷不了的轉給值班的人"},
-  {"ep": "F28", "film": "取消訂閱", "role": "扣款盤點助理", "tags": ["家庭", "理財"], "repo": "ai-theater-f28-cancel-subscriptions", "film_url": "https://youtu.be/Ai2Q38OHzco", "short_url": "", "status": "demo",
+  {"ep": "F28", "film": "取消訂閱", "role": "扣款盤點助理", "tags": ["家庭", "理財"], "repo": "ai-theater-f28-cancel-subscriptions", "film_url": "https://youtu.be/Ai2Q38OHzco", "short_url": "https://youtu.be/lAkN5VcH8TU", "status": "demo",
    "does": "找出每月固定扣款、整理取消步驟；本人沒說取消就不取消"},
-  {"ep": "F35", "film": "第四十七版", "role": "婚禮致詞改稿助理", "tags": ["寫作", "家庭"], "repo": "ai-theater-f35-wedding-speech", "film_url": "https://youtu.be/CnkGVJiAF7Q", "short_url": "", "status": "demo",
+  {"ep": "F35", "film": "第四十七版", "role": "婚禮致詞改稿助理", "tags": ["寫作", "家庭"], "repo": "ai-theater-f35-wedding-speech", "film_url": "https://youtu.be/CnkGVJiAF7Q", "short_url": "https://youtu.be/iM4Jqy0N8fQ", "status": "demo",
    "does": "用說話者口吻寫致詞，記住每次退稿理由"}
  ]
 }
