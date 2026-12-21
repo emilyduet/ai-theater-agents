@@ -29,8 +29,13 @@ rows = "\n".join(
 - 「哪些事一定交給人」寫在程式裡，不交給模型決定。
 - ⚠ 全部都是 **demo**：手冊是範例，不是任何單位的正式規定。用法與限制請看各 repo 的 README。
 
+## 目前都是概念性 Skill｜需要客製化？
+這裡的每一位數位員工都是**概念性的示範 Skill**，不是可以直接上線的產品。想把它做成你自己的版本（換成貴公司的手冊、接上你們的系統、加上你們的規則），歡迎來信討論客製化開發：
+
+📮 **iii.emily.duet@gmail.com**
+
 ## English
-A growing roster of "digital employee" Skills, one per AI Theater film episode (currently {n}). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are demos — see each repo for usage and limitations.
+A growing roster of "digital employee" Skills, one per AI Theater film episode (currently {n}). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are concept demos — see each repo for usage and limitations. For custom development, email **iii.emily.duet@gmail.com**.
 
 MIT License © 2026 EmilyDuet
 """, encoding="utf-8")
