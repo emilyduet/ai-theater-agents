@@ -21,6 +21,7 @@ EmilyDuet 的原創短片系列【AI 劇場】裡，每一集都有一位 AI 員
 需要 Python 3.9 以上，不需要安裝任何套件。
 ```bash
 git clone <this repo> && cd ai_theater_agents
+python web.py                     # 網頁介面 → http://127.0.0.1:8765
 python run.py all                 # mock 模式，離線、免金鑰
 python run.py hotline_triage      # 只跑一個
 python -m unittest -v             # 測試
@@ -36,6 +37,7 @@ python run.py all --brain codex      # 需要已登入的 Codex CLI
 ## Quick start (English)
 Python 3.9+, standard library only.
 ```bash
+python web.py                           # web UI at http://127.0.0.1:8765
 python run.py all                       # offline mock mode, no key needed
 python run.py all --brain claude        # needs ANTHROPIC_API_KEY (paid API)
 python run.py all --brain openai        # needs OPENAI_API_KEY (paid API)

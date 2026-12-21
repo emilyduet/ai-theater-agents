@@ -41,6 +41,18 @@ class T(unittest.TestCase):
         self.assertEqual(out["versions"][-1]["feedback"], "可以")
         self.assertEqual(len(out["rules_learned"]), 4)
 
+    def test_web_api(self):
+        import json, threading, urllib.request
+        from http.server import ThreadingHTTPServer
+        import web
+        srv = ThreadingHTTPServer(("127.0.0.1", 0), web.H)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        u = f"http://127.0.0.1:{srv.server_port}"
+        d = json.load(urllib.request.urlopen(u + "/api/run/hotline_triage"))
+        self.assertTrue(d["result"]["calls"][-1]["to_human"])
+        self.assertIn("AI 劇場", urllib.request.urlopen(u + "/").read().decode("utf-8"))
+        srv.shutdown()
+
 
 if __name__ == "__main__":
     unittest.main()
