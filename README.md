@@ -3,15 +3,17 @@
 > 先有雞還是先有蛋？我們是先拍了短片，才寫出這些 AI 代理。
 > Chicken or egg? We made the short films first — then built the agents in them.
 
+📺 頻道 EmilyDuet：https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ ｜ 🔔 訂閱：https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ?sub_confirmation=1
+
 EmilyDuet 的原創短片系列【AI 劇場】裡，每一集都有一位 AI 員工／AI 代理。
 這個 repo 把其中四位做成可以執行的小程式：沒有金鑰也能用 mock 模式離線跑，有金鑰可以接 Claude、OpenAI 或 Codex CLI。
 
-| Agent | 做什麼 / What it does | 劇場集數 / Film |
-|---|---|---|
-| `receipt_notes` | 讀洗衣店收據備註→待辦；做不到的事標出來留給人 | F02《媽媽的備註欄》 https://youtu.be/d6eyYjjGSIw |
-| `hotline_triage` | 颱風夜熱線分流；沒有聲音的電話轉給值班的人 | F07《等您先掛》 https://youtu.be/Itrx7uIqstI |
-| `subscription_audit` | 找出每月固定扣款，一項一項問，本人沒回答就不取消 | F28《取消訂閱》 https://youtu.be/Ai2Q38OHzco |
-| `speech_drafter` | 婚禮致詞改稿，記住每一次「不行」的理由 | F35《第四十七版》 https://youtu.be/CnkGVJiAF7Q |
+| Agent | 做什麼 / What it does | 劇場集數 / Film | 介紹 Short / Demo Short |
+|---|---|---|---|
+| `receipt_notes` | 讀洗衣店收據備註→待辦；做不到的事標出來留給人 | F02《媽媽的備註欄》 https://youtu.be/d6eyYjjGSIw | （Short 公開後補上） |
+| `hotline_triage` | 颱風夜熱線分流；沒有聲音的電話轉給值班的人 | F07《等您先掛》 https://youtu.be/Itrx7uIqstI | （Short 公開後補上） |
+| `subscription_audit` | 找出每月固定扣款，一項一項問，本人沒回答就不取消 | F28《取消訂閱》 https://youtu.be/Ai2Q38OHzco | （Short 公開後補上） |
+| `speech_drafter` | 婚禮致詞改稿，記住每一次「不行」的理由 | F35《第四十七版》 https://youtu.be/CnkGVJiAF7Q | （Short 公開後補上） |
 
 完整播放清單 / Playlist: https://www.youtube.com/playlist?list=PLHfrjDVEc8Ts
 
