@@ -7,7 +7,7 @@
 ▶️ AI 劇場播放清單：https://www.youtube.com/playlist?list=PLHfrjDVEc8Ts
 📱 1 分鐘總覽 Short：https://youtu.be/GgfpSuPzf3c
 
-## 員工名冊（目前 8 位，持續增加，依劇場集數排序）
+## 員工名冊（目前 12 位，持續增加，依劇場集數排序）
 | 集數 | 數位員工 Skill | 做什麼 | 分類 | 它的故事 | 介紹 Short | 狀態 |
 |---|---|---|---|---|---|---|
 | F02 | [洗衣店數位員工](https://github.com/emilyduet/ai-theater-f02-laundry-notes) | 洗法、取件、修補問答，收據備註變待辦；賠償客訴交給老闆 | `門市` `客服` | [《媽媽的備註欄》](https://youtu.be/d6eyYjjGSIw) | [看 Short](https://youtu.be/ozuIvUDO38o) | 🧪 demo |
@@ -16,6 +16,10 @@
 | F28 | [扣款盤點助理](https://github.com/emilyduet/ai-theater-f28-cancel-subscriptions) | 找出每月固定扣款、整理取消步驟；本人沒說取消就不取消 | `家庭` `理財` | [《取消訂閱》](https://youtu.be/Ai2Q38OHzco) | [看 Short](https://youtu.be/lAkN5VcH8TU) | 🧪 demo |
 | F35 | [婚禮致詞改稿助理](https://github.com/emilyduet/ai-theater-f35-wedding-speech) | 用說話者口吻寫致詞，記住每次退稿理由 | `寫作` `家庭` | [《第四十七版》](https://youtu.be/CnkGVJiAF7Q) | [看 Short](https://youtu.be/iM4Jqy0N8fQ) | 🧪 demo |
 | F38 | [櫃台交接數位員工](https://github.com/emilyduet/ai-theater-f38-counter-handover) | 把前輩筆記變成客人備忘，照規定回答；要破例的、看不懂的問人 | `門市` `公共服務` | [《交接》](https://youtu.be/5GNNg7p-koc) | [看 Short](https://youtu.be/oQrzH-3QBAE) | 🧪 demo |
+| F39 | [家庭調解整理助理](https://github.com/emilyduet/ai-theater-f39-one-overlap) | 把氣話整理成需求、比對兩張清單；不判對錯，未同意不轉述原話 | `家庭` `溝通` | [《只有一項重疊》](https://youtu.be/LPKvfg5cjfM) | [看 Short](https://youtu.be/iTAJN4R1Dng) | 🧪 demo |
+| F41 | [長輩慢旅行規劃助理](https://github.com/emilyduet/ai-theater-f41-slow-trip) | 照長輩體力排行程、剔除不適合輪椅的景點；沒有同意不訂位不付款 | `家庭` `旅遊` | [《欠了五十年的蜜月》](https://youtu.be/F8zMPjDTeic) | [看 Short](https://youtu.be/I5GlWwwQL9w) | 🧪 demo |
+| F46 | [小店排班助理](https://github.com/emilyduet/ai-theater-f46-new-year-shift) | 排班表並附理由、檢查休息時數；同一個人長期扛辛苦班就停下來，請店長去問 | `門市` `排班` | [《除夕班》](https://youtu.be/9jJay-0J1bM) | [看 Short](https://youtu.be/D1uZvZK1ZCg) | 🧪 demo |
+| F47 | [小店對帳助理](https://github.com/emilyduet/ai-theater-f47-third-column) | 手寫帳變表格、逐筆核對應收與實收；先找規律，不指認誰拿了錢 | `門市` `記帳` | [《第三欄》](https://youtu.be/aeCB86aXuig) | [看 Short](https://youtu.be/7Uzhi5llXUA) | 🧪 demo |
 | F48 | [會議記錄助理](https://github.com/emilyduet/ai-theater-f48-meeting-four-seconds) | 列待辦、算每個人的發言時間、留下被蓋過去的話；沒表態不寫成同意 | `辦公室` `家庭` | [《發言時間：四秒》](https://youtu.be/cYdpOEVCCAA) | [看 Short](https://youtu.be/PgoB2przo8U) | 🧪 demo |
 | F55 | [防詐助理](https://github.com/emilyduet/ai-theater-f55-scam-guard) | 對照詐騙話術、整理每月來電報告；封鎖與匯款交給本人和家人 | `家庭` `安全` | [《她知道是假的》](https://youtu.be/R_Uxz0s7Uj4) | [看 Short](https://youtu.be/_uC98XsOppw) | 🧪 demo |
 
@@ -34,6 +38,6 @@
 📮 **iii.emily.duet@gmail.com**
 
 ## English
-A growing roster of "digital employee" Skills, one per AI Theater film episode (currently 8). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are concept demos — see each repo for usage and limitations. For custom development, email **iii.emily.duet@gmail.com**.
+A growing roster of "digital employee" Skills, one per AI Theater film episode (currently 12). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are concept demos — see each repo for usage and limitations. For custom development, email **iii.emily.duet@gmail.com**.
 
 MIT License © 2026 EmilyDuet

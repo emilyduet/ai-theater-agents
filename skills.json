@@ -17,6 +17,14 @@
   {"ep": "F48", "film": "發言時間：四秒", "role": "會議記錄助理", "tags": ["辦公室", "家庭"], "repo": "ai-theater-f48-meeting-four-seconds", "film_url": "https://youtu.be/cYdpOEVCCAA", "short_url": "https://youtu.be/PgoB2przo8U", "status": "demo",
    "does": "列待辦、算每個人的發言時間、留下被蓋過去的話；沒表態不寫成同意"},
   {"ep": "F55", "film": "她知道是假的", "role": "防詐助理", "tags": ["家庭", "安全"], "repo": "ai-theater-f55-scam-guard", "film_url": "https://youtu.be/R_Uxz0s7Uj4", "short_url": "https://youtu.be/_uC98XsOppw", "status": "demo",
-   "does": "對照詐騙話術、整理每月來電報告；封鎖與匯款交給本人和家人"}
+   "does": "對照詐騙話術、整理每月來電報告；封鎖與匯款交給本人和家人"},
+  {"ep": "F46", "film": "除夕班", "role": "小店排班助理", "tags": ["門市", "排班"], "repo": "ai-theater-f46-new-year-shift", "film_url": "https://youtu.be/9jJay-0J1bM", "short_url": "https://youtu.be/D1uZvZK1ZCg", "status": "demo",
+   "does": "排班表並附理由、檢查休息時數；同一個人長期扛辛苦班就停下來，請店長去問"},
+  {"ep": "F47", "film": "第三欄", "role": "小店對帳助理", "tags": ["門市", "記帳"], "repo": "ai-theater-f47-third-column", "film_url": "https://youtu.be/aeCB86aXuig", "short_url": "https://youtu.be/7Uzhi5llXUA", "status": "demo",
+   "does": "手寫帳變表格、逐筆核對應收與實收；先找規律，不指認誰拿了錢"},
+  {"ep": "F41", "film": "欠了五十年的蜜月", "role": "長輩慢旅行規劃助理", "tags": ["家庭", "旅遊"], "repo": "ai-theater-f41-slow-trip", "film_url": "https://youtu.be/F8zMPjDTeic", "short_url": "https://youtu.be/I5GlWwwQL9w", "status": "demo",
+   "does": "照長輩體力排行程、剔除不適合輪椅的景點；沒有同意不訂位不付款"},
+  {"ep": "F39", "film": "只有一項重疊", "role": "家庭調解整理助理", "tags": ["家庭", "溝通"], "repo": "ai-theater-f39-one-overlap", "film_url": "https://youtu.be/LPKvfg5cjfM", "short_url": "https://youtu.be/iTAJN4R1Dng", "status": "demo",
+   "does": "把氣話整理成需求、比對兩張清單；不判對錯，未同意不轉述原話"}
  ]
 }
