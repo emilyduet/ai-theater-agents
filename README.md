@@ -2,7 +2,7 @@
 
 **12 個可以裝進 Claude Code、Codex 的 AI 員工 Skill：排班、對帳、寫履歷、會議記錄、防詐、旅遊行程……每個都有本機問答網頁，不用金鑰。**
 
-*12 open-source AI-employee skills for Claude Code and Codex: shift scheduling, bookkeeping checks, resumes, meeting minutes, scam alerts, travel planning and more. Each has a local Q&A web page; no API keys needed. (UI and sample data in Traditional Chinese.)*
+*12 free, source-available AI-employee skills for Claude Code and Codex: shift scheduling, bookkeeping checks, resumes, meeting minutes, scam alerts, travel planning and more. Each has a local Q&A web page; no API keys needed. (UI and sample data in Traditional Chinese.)*
 
 🧪 **已經完整實測、附每一步截圖：**[小店排班助理](https://github.com/emilyduet/ai-theater-f46-new-year-shift)（Claude 排 21 個班，程式逐格檢查）｜[看實測 Short](https://youtu.be/MCVs8Z79M6I)。其他會陸續補上。
 
@@ -46,4 +46,6 @@
 ## English
 A growing roster of "digital employee" Skills, one per AI Theater film episode (currently 12). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are concept demos — see each repo for usage and limitations. For custom development, email **iii.emily.duet@gmail.com**.
 
-MIT License © 2026 EmilyDuet
+授權：[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。可以分享和修改，請標示 EmilyDuet 並附上原版連結；不可以商業使用。
+
+Licensed under CC BY-NC 4.0 © 2026 EmilyDuet
