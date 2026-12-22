@@ -13,7 +13,7 @@ rows = "\n".join(
 
 *{n} open-source AI-employee skills for Claude Code and Codex: shift scheduling, bookkeeping checks, resumes, meeting minutes, scam alerts, travel planning and more. Each has a local Q&A web page; no API keys needed. (UI and sample data in Traditional Chinese.)*
 
-🧪 **已經完整實測、附每一步截圖：**[小店排班助理](https://github.com/emilyduet/ai-theater-f46-new-year-shift)（Claude 排 21 個班，程式逐格檢查）。其他會陸續補上。
+🧪 **已經完整實測、附每一步截圖：**[小店排班助理](https://github.com/emilyduet/ai-theater-f46-new-year-shift)（Claude 排 21 個班，程式逐格檢查）｜[看實測 Short](https://youtu.be/MCVs8Z79M6I)。其他會陸續補上。
 
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 每一集【AI 劇場】都可能長出一個真的數位員工。我們先拍短片，再把片裡的 AI 員工做成你的 Claude Code、Codex 或任何 AI agent 都能裝上的 Skill。
