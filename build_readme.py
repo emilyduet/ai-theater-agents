@@ -9,6 +9,12 @@ rows = "\n".join(
     f"[《{s['film']}》]({s['film_url']}) | {'[看 Short](' + s['short_url'] + ')' if s.get('short_url') else '即將上線'} | {STATUS.get(s['status'], s['status'])} |" for s in sk)
 (H / "README.md").write_text(f"""# AI 劇場的數位員工 Skills｜AI Theater Digital-Employee Skills
 
+**{n} 個可以裝進 Claude Code、Codex 的 AI 員工 Skill：排班、對帳、寫履歷、會議記錄、防詐、旅遊行程……每個都有本機問答網頁，不用金鑰。**
+
+*{n} open-source AI-employee skills for Claude Code and Codex: shift scheduling, bookkeeping checks, resumes, meeting minutes, scam alerts, travel planning and more. Each has a local Q&A web page; no API keys needed. (UI and sample data in Traditional Chinese.)*
+
+🧪 **已經完整實測、附每一步截圖：**[小店排班助理](https://github.com/emilyduet/ai-theater-f46-new-year-shift)（Claude 排 21 個班，程式逐格檢查）。其他會陸續補上。
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 每一集【AI 劇場】都可能長出一個真的數位員工。我們先拍短片，再把片裡的 AI 員工做成你的 Claude Code、Codex 或任何 AI agent 都能裝上的 Skill。
 
