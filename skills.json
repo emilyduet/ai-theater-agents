@@ -9,6 +9,14 @@
   {"ep": "F28", "film": "取消訂閱", "role": "扣款盤點助理", "tags": ["家庭", "理財"], "repo": "ai-theater-f28-cancel-subscriptions", "film_url": "https://youtu.be/Ai2Q38OHzco", "short_url": "https://youtu.be/lAkN5VcH8TU", "status": "demo",
    "does": "找出每月固定扣款、整理取消步驟；本人沒說取消就不取消"},
   {"ep": "F35", "film": "第四十七版", "role": "婚禮致詞改稿助理", "tags": ["寫作", "家庭"], "repo": "ai-theater-f35-wedding-speech", "film_url": "https://youtu.be/CnkGVJiAF7Q", "short_url": "https://youtu.be/iM4Jqy0N8fQ", "status": "demo",
-   "does": "用說話者口吻寫致詞，記住每次退稿理由"}
+   "does": "用說話者口吻寫致詞，記住每次退稿理由"},
+  {"ep": "F13", "film": "工作經歷：無", "role": "二度就業履歷助理", "tags": ["求職", "家庭"], "repo": "ai-theater-f13-resume-blank", "film_url": "https://youtu.be/4lIhgtUXMzc", "short_url": "", "status": "demo",
+   "does": "把家務、照顧、理財寫成工作經歷，比對職缺；沒做過的不寫，寄出前要本人同意"},
+  {"ep": "F38", "film": "交接", "role": "櫃台交接數位員工", "tags": ["門市", "公共服務"], "repo": "ai-theater-f38-counter-handover", "film_url": "https://youtu.be/5GNNg7p-koc", "short_url": "", "status": "demo",
+   "does": "把前輩筆記變成客人備忘，照規定回答；要破例的、看不懂的問人"},
+  {"ep": "F48", "film": "發言時間：四秒", "role": "會議記錄助理", "tags": ["辦公室", "家庭"], "repo": "ai-theater-f48-meeting-four-seconds", "film_url": "https://youtu.be/cYdpOEVCCAA", "short_url": "", "status": "demo",
+   "does": "列待辦、算每個人的發言時間、留下被蓋過去的話；沒表態不寫成同意"},
+  {"ep": "F55", "film": "她知道是假的", "role": "防詐助理", "tags": ["家庭", "安全"], "repo": "ai-theater-f55-scam-guard", "film_url": "https://youtu.be/R_Uxz0s7Uj4", "short_url": "", "status": "demo",
+   "does": "對照詐騙話術、整理每月來電報告；封鎖與匯款交給本人和家人"}
  ]
 }

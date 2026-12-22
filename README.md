@@ -7,13 +7,17 @@
 ▶️ AI 劇場播放清單：https://www.youtube.com/playlist?list=PLHfrjDVEc8Ts
 📱 1 分鐘總覽 Short：https://youtu.be/GgfpSuPzf3c
 
-## 員工名冊（目前 4 位，持續增加，依劇場集數排序）
+## 員工名冊（目前 8 位，持續增加，依劇場集數排序）
 | 集數 | 數位員工 Skill | 做什麼 | 分類 | 它的故事 | 介紹 Short | 狀態 |
 |---|---|---|---|---|---|---|
 | F02 | [洗衣店數位員工](https://github.com/emilyduet/ai-theater-f02-laundry-notes) | 洗法、取件、修補問答，收據備註變待辦；賠償客訴交給老闆 | `門市` `客服` | [《媽媽的備註欄》](https://youtu.be/d6eyYjjGSIw) | [看 Short](https://youtu.be/ozuIvUDO38o) | 🧪 demo |
 | F07 | [颱風夜熱線分流員](https://github.com/emilyduet/ai-theater-f07-storm-hotline) | 來電分類、查派案流程；沒有聲音、判斷不了的轉給值班的人 | `客服` `公共服務` | [《等您先掛》](https://youtu.be/Itrx7uIqstI) | [看 Short](https://youtu.be/HtOlFYqkNl0) | 🧪 demo |
+| F13 | [二度就業履歷助理](https://github.com/emilyduet/ai-theater-f13-resume-blank) | 把家務、照顧、理財寫成工作經歷，比對職缺；沒做過的不寫，寄出前要本人同意 | `求職` `家庭` | [《工作經歷：無》](https://youtu.be/4lIhgtUXMzc) | 即將上線 | 🧪 demo |
 | F28 | [扣款盤點助理](https://github.com/emilyduet/ai-theater-f28-cancel-subscriptions) | 找出每月固定扣款、整理取消步驟；本人沒說取消就不取消 | `家庭` `理財` | [《取消訂閱》](https://youtu.be/Ai2Q38OHzco) | [看 Short](https://youtu.be/lAkN5VcH8TU) | 🧪 demo |
 | F35 | [婚禮致詞改稿助理](https://github.com/emilyduet/ai-theater-f35-wedding-speech) | 用說話者口吻寫致詞，記住每次退稿理由 | `寫作` `家庭` | [《第四十七版》](https://youtu.be/CnkGVJiAF7Q) | [看 Short](https://youtu.be/iM4Jqy0N8fQ) | 🧪 demo |
+| F38 | [櫃台交接數位員工](https://github.com/emilyduet/ai-theater-f38-counter-handover) | 把前輩筆記變成客人備忘，照規定回答；要破例的、看不懂的問人 | `門市` `公共服務` | [《交接》](https://youtu.be/5GNNg7p-koc) | 即將上線 | 🧪 demo |
+| F48 | [會議記錄助理](https://github.com/emilyduet/ai-theater-f48-meeting-four-seconds) | 列待辦、算每個人的發言時間、留下被蓋過去的話；沒表態不寫成同意 | `辦公室` `家庭` | [《發言時間：四秒》](https://youtu.be/cYdpOEVCCAA) | 即將上線 | 🧪 demo |
+| F55 | [防詐助理](https://github.com/emilyduet/ai-theater-f55-scam-guard) | 對照詐騙話術、整理每月來電報告；封鎖與匯款交給本人和家人 | `家庭` `安全` | [《她知道是假的》](https://youtu.be/R_Uxz0s7Uj4) | 即將上線 | 🧪 demo |
 
 > 這個表由 `skills.json` 自動產生（`python build_readme.py`），請不要手改表格。
 
@@ -30,6 +34,6 @@
 📮 **iii.emily.duet@gmail.com**
 
 ## English
-A growing roster of "digital employee" Skills, one per AI Theater film episode (currently 4). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are concept demos — see each repo for usage and limitations. For custom development, email **iii.emily.duet@gmail.com**.
+A growing roster of "digital employee" Skills, one per AI Theater film episode (currently 8). Each repo has a `SKILL.md` for Claude Code / Codex / any agent, a sample markdown knowledge base, and a local RAG Q&A web app powered by your own logged-in Claude Code CLI or Codex CLI. All are concept demos — see each repo for usage and limitations. For custom development, email **iii.emily.duet@gmail.com**.
 
 MIT License © 2026 EmilyDuet
